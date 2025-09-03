@@ -16,3 +16,13 @@
     padding-right: 30px;
     margin-left: 100px;
 }
+
+#pusheen1{
+    width: 150px;
+    float: left;
+}
+
+#pusheen2{
+    width: 150px;
+    float: right;
+}
