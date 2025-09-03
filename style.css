@@ -1,0 +1,18 @@
+#first_p{
+    color: whitesmoke;
+    background-color: black;
+    width: 250px;
+    padding: 20px 30px;
+    margin-bottom: 50px;
+    margin-left: 100px;
+}
+#second_p{
+    color: white;
+    background-color: maroon;
+    width: 250px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-left: 100px;
+}
